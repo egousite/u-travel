@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "路线",
+  "usingComponents": {
+    "uv-rate": "../../uni_modules/uv-rate/components/uv-rate/uv-rate",
+    "uv-scroll-list": "../../uni_modules/uv-scroll-list/components/uv-scroll-list/uv-scroll-list"
+  }
+}

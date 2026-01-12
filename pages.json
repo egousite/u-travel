@@ -1,0 +1,69 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "EGOUTRAVEL"
+			}
+		},
+		{
+			"path": "pages/like/like",
+			"style": {
+				"navigationBarTitleText": "喜欢"
+			}
+		},
+		{
+			"path": "pages/my/my",
+			"style": {
+				"navigationBarTitleText": "我的"
+			}
+		},
+		{
+			"path": "pages/detail/detail",
+			"style": {
+				"navigationBarTitleText": "景区详情"
+			}
+		},
+		{
+			"path": "pages/line/line",
+			"style": {
+				"navigationBarTitleText": "路线"
+			}
+		}
+	],
+	"tabBar": {
+		"color": "#7A7E83",
+		"selectedColor": "#2867CE",
+		"borderStyle": "black",
+		"backgroundColor": "#ffffff",
+		"list": [{
+			"pagePath": "pages/index/index",
+			"iconPath": "/static/tabbar/ly-home01.png",
+			"selectedIconPath": "/static/tabbar/ly-home.png",
+			"text": "首页"
+		}, {
+			"pagePath": "pages/like/like",
+			"iconPath": "/static/tabbar/ly-link01.png",
+			"selectedIconPath": "/static/tabbar/ly-link.png",
+			"text": "喜欢"
+		}, {
+			"pagePath": "pages/my/my",
+			"iconPath": "/static/tabbar/ly-my01.png",
+			"selectedIconPath": "/static/tabbar/ly-my.png",
+			"text": "我的"
+		}]
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	 "easycom": {
+			"autoscan": true,
+			"custom": {
+				"^uv-(.*)": "@climblee/uv-ui/components/uv-$1/uv-$1.vue"
+			}
+		},
+	"uniIdRouter": {}
+}
